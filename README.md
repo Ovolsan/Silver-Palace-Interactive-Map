@@ -84,10 +84,10 @@
 2. Закройте игру.
 3. Скопируйте файл `SPInteractiveMap_99_P.pak` в память телефона, в папку
    `Android/data/com.elementagames.silverpalace.google/files/UnrealGame/SilverPalace/SilverPalace/Saved/Paks/`
-   Это можно сделать с компьютера по кабелю (режим передачи файлов) или файловым менеджером, у которого есть доступ к `Android/data`.
+   Это можно сделать с компьютера по кабелю или файловым менеджером, у которого есть доступ к `Android/data`, например super file или через ADB.
 4. Запустите игру и откройте большую карту.
 
-Если папку `Android/data` не видно, скопируйте файл с компьютера через adb (на телефоне включите отладку по USB):
+Команда для ADB (на телефоне включите отладку по USB):
 
 ```
 adb push SPInteractiveMap_99_P.pak /sdcard/Android/data/com.elementagames.silverpalace.google/files/UnrealGame/SilverPalace/SilverPalace/Saved/Paks/
