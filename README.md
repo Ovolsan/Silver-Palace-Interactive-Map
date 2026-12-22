@@ -66,7 +66,7 @@
 
 ## Установка на ПК
 
-1. Поставьте обход защиты от сторонних модов (есть в моём [Discord](https://discord.com/invite/2beTUPzyxe) или в лаунчерах модов с такой функцией, например Aurora).
+1. Поставьте обход защиты от сторонних модов (есть в [моём Discord](https://discord.com/invite/2beTUPzyxe) или лаунчеры модов с таким функционалом, например [Aurora](https://gamebanana.com/tools/25428) или [Silverium](https://gamebanana.com/tools/25427)).
 2. Скачайте архив `SP_Interactive_Map_<версия>_PC.zip` из [последнего релиза](https://github.com/Ovolsan/Silver-Palace-Interactive-Map/releases/latest).
 3. Распакуйте папку `SP Interactive Map` в папку модов игры:
    `…\Silver Palace\SilverPalace\Content\Paks\Mods\`
