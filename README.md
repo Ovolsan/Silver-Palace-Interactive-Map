@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/Ovolsan/Silver-Palace-Interactive-Map/releases/latest"><b>⬇ Скачать</b></a> ·
-  <a href="https://discord.com/invite/TNevady"><b>💬 Discord</b></a>
+  <a href="https://discord.com/invite/2beTUPzyxe"><b>💬 Discord</b></a>
 </p>
 
 ---
@@ -66,7 +66,7 @@
 
 ## Установка на ПК
 
-1. Поставьте обход защиты от сторонних модов (есть в моём [Discord](https://discord.com/invite/TNevady) или в лаунчерах модов с такой функцией, например Aurora).
+1. Поставьте обход защиты от сторонних модов (есть в моём [Discord](https://discord.com/invite/2beTUPzyxe) или в лаунчерах модов с такой функцией, например Aurora).
 2. Скачайте архив `SP_Interactive_Map_<версия>_PC.zip` из [последнего релиза](https://github.com/Ovolsan/Silver-Palace-Interactive-Map/releases/latest).
 3. Распакуйте папку `SP Interactive Map` в папку модов игры:
    `…\Silver Palace\SilverPalace\Content\Paks\Mods\`
@@ -108,7 +108,7 @@ adb push SPInteractiveMap_99_P.pak /sdcard/Android/data/com.elementagames.silver
 
 ## Вопросы и ошибки
 
-Пишите в [Discord](https://discord.com/invite/TNevady) или в [Issues](https://github.com/Ovolsan/Silver-Palace-Interactive-Map/issues).
+Пишите в [Discord](https://discord.com/invite/2beTUPzyxe) или в [Issues](https://github.com/Ovolsan/Silver-Palace-Interactive-Map/issues).
 Приложите версию мода и файл `SilverPalace\Saved\SPIM_Status.txt` (на Android — `SPIM_Status.txt` в папке `Saved`, на уровень выше `Paks`) — в нём состояние мода и найденные ошибки.
 
 Автор: Ovolya.
