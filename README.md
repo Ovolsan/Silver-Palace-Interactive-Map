@@ -27,9 +27,9 @@
 </p>
 
 <p align="center">
-  <img src="images/minimap.jpg" height="250" alt="Метки на миникарте">
-  <img src="images/map-close.jpg" height="250" alt="Метки вблизи">
-  <img src="images/filters-chinese.jpg" height="250" alt="Меню на китайском языке"><br>
+  <img src="images/minimap.jpg" width="34%" alt="Метки на миникарте">
+  <img src="images/map-close.jpg" width="48%" alt="Метки вблизи">
+  <img src="images/filters-chinese.jpg" width="14.5%" alt="Меню на китайском языке"><br>
   <sub>Миникарта · Метки вблизи · Меню на языке игры</sub>
 </p>
 
