@@ -15,6 +15,24 @@
   <a href="https://www.patreon.com/cw/Ovolya"><b>❤ Patreon</b></a>
 </p>
 
+<p align="center">
+  <img src="images/map.jpg" width="820" alt="Метки на большой карте"><br>
+  <sub>Метки на большой карте</sub>
+</p>
+
+<p align="center">
+  <img src="images/map-filters.jpg" width="49%" alt="Переключатели в панели фильтров карты">
+  <img src="images/beams.jpg" width="49%" alt="Лучи света над метками"><br>
+  <sub>Переключатели в панели фильтров · Лучи света над метками</sub>
+</p>
+
+<p align="center">
+  <img src="images/minimap.jpg" height="250" alt="Метки на миникарте">
+  <img src="images/map-close.jpg" height="250" alt="Метки вблизи">
+  <img src="images/filters-chinese.jpg" height="250" alt="Меню на китайском языке"><br>
+  <sub>Миникарта · Метки вблизи · Меню на языке игры</sub>
+</p>
+
 ---
 
 ## Что умеет
@@ -69,6 +87,12 @@
 ## SPIM Editor
 
 Программа для Windows, на русском и английском. Лежит в архиве для ПК рядом с папкой мода, запускать её можно из любого места, установка не нужна.
+
+<p align="center">
+  <img src="images/editor-markers.jpg" width="49%" alt="SPIM Editor: список меток">
+  <img src="images/editor-beams.jpg" width="49%" alt="SPIM Editor: лучи и цвета"><br>
+  <sub>Метки · Лучи и цвета (программа на английском)</sub>
+</p>
 
 - **Метки:** скрыть любую метку, переставить её или добавить свою. ID метки виден в игре на её карточке.
 - **Переставить метку туда, где вы стоите:** в игре откройте фильтры карты и щёлкните по строке «Координаты».
@@ -128,6 +152,11 @@ adb push SPInteractiveMap_99_P.pak /sdcard/Android/data/com.elementagames.silver
 
 Пишите в [Discord](https://discord.com/invite/2beTUPzyxe) или в [Issues](https://github.com/Ovolsan/Silver-Palace-Interactive-Map/issues).
 Приложите версию мода и файл `SilverPalace\Saved\SPIM_Status.txt` (на Android — `SPIM_Status.txt` в папке `Saved`, на уровень выше `Paks`) — в нём состояние мода и найденные ошибки.
+
+<p align="center">
+  <img src="images/next-mod.jpg" width="820" alt="Анонс следующего мода"><br>
+  <sub>Анонс следующего мода :3</sub>
+</p>
 
 Поддержать автора: [Patreon](https://www.patreon.com/cw/Ovolya).
 
